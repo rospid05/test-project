@@ -1,0 +1,8 @@
+{
+  "mappings": [
+    "/content/test-project-martina/:/"
+  ],
+  "includes": [
+    "/content/test-project-martina/"
+  ]
+}
