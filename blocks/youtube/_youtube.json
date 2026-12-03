@@ -1,0 +1,54 @@
+{
+  "definitions": [
+    {
+      "title": "YouTube Video",
+      "id": "youtube",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "core/franklin/components/block/v1/block",
+            "template": {
+              "name": "YouTube",
+              "model": "youtube"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "youtube",
+      "fields": [
+        {
+          "component": "text",
+          "valueType": "string",
+          "name": "url",
+          "label": "YouTube URL",
+          "description": "e.g. https://www.youtube.com/watch?v=VIDEO_ID or https://youtu.be/VIDEO_ID",
+          "required": true
+        },
+        {
+          "component": "text",
+          "valueType": "string",
+          "name": "title",
+          "label": "Video title",
+          "description": "Used for accessibility (screen readers)"
+        },
+        {
+          "component": "multiselect",
+          "name": "classes",
+          "label": "Options",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Vertical (Shorts, 9:16)",
+              "value": "vertical"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "filters": []
+}
